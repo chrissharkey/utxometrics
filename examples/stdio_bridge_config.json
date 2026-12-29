@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "utxometrics": {
+      "command": "python3",
+      "args": ["/absolute/path/to/utxometrics/src/utxometrics_mcp_stdio.py"],
+      "env": {
+        "UTXO_METRICS_API_KEY": ""
+      }
+    }
+  }
+}

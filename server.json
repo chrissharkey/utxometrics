@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.utxometrics/utxometrics",
+  "title": "UTXO Metrics — Bitcoin On-Chain Analytics",
+  "description": "Bitcoin on-chain analytics: MVRV Z-Score, Realized Price, SOPR, Puell Multiple, fees, and whales.",
+  "version": "1.0.0",
+  "websiteUrl": "https://utxometrics.com/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.utxometrics.com/mcp",
+      "headers": [
+        {
+          "description": "Optional API key for higher rate limits (free key at https://utxometrics.com/signup)",
+          "isSecret": true,
+          "name": "X-API-Key"
+        }
+      ]
+    }
+  ]
+}

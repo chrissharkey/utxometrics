@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "utxometrics": {
+      "type": "http",
+      "url": "https://api.utxometrics.com/mcp"
+    }
+  }
+}
