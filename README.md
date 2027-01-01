@@ -241,6 +241,8 @@ More in [`examples/`](examples): shell, Python REST and Python MCP clients, plus
 - Dormant wallets: https://utxometrics.com/dormant-bitcoin-wallets
 - Mempool: https://utxometrics.com/bitcoin-mempool
 - MVRV Z-Score: https://utxometrics.com/mvrv-z-score
+- Bitcoin fee estimator: https://utxometrics.com/bitcoin-fee-estimator
+- State of the Bitcoin network report: https://utxometrics.com/reports/bitcoin-on-chain-state
 - All metrics: https://utxometrics.com/metrics
 - Daily research briefs: https://utxometrics.com/research
 
